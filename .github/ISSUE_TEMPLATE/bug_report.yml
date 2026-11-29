@@ -1,0 +1,40 @@
+name: Report a stitch problem
+description: Report incomplete output, capture failures, or slow processing.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue and its attachments will be public. Review any files before attaching them. A debug capture includes the selected screen recording. Please use a non-sensitive reproduction; do not include private messages or account details."
+  - type: input
+    id: version
+    attributes:
+      label: Stitch version and build
+      description: "Find these under Settings → About Stitch."
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac chip
+      placeholder: "macOS 15.7, M2"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened?
+      description: "Which app were you capturing? Describe the steps, expected result, and actual result. Avoid private page URLs."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional evidence
+      description: "Attach a reviewed screenshot or ZIP here. ZIP files must be under 25 MB. Omit sensitive material; reporting without attachments is fine."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Public report
+      options:
+        - label: "I understand this report and any attached files are public, and have reviewed what I am sharing."
+          required: true
